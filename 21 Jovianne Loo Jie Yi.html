@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>日本国家介绍</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans SC', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+
+    header {
+      background: url('https://upload.wikimedia.org/wikipedia/commons/5/5e/Mount_Fuji_from_Hotel_Mt_Fuji_2020-11.jpg') center/cover no-repeat;
+      height: 350px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+
+    header h1 {
+      font-size: 3em;
+      background: rgba(0,0,0,0.5);
+      padding: 10px 20px;
+      border-radius: 10px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      color: #c0392b;
+      margin-bottom: 10px;
+    }
+
+    /* 新增：照片网格布局 */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    figure {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    figure:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    }
+
+    figure img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+
+    figcaption {
+      padding: 10px;
+      font-size: 0.95em;
+      color: #666;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+
+    /* 按钮样式 */
+    button {
+      background: #e74c3c;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1.1em;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #c0392b;
+    }
+
+    /* 冷知识文字框美化 */
+    #funFact {
+      margin-top: 15px;
+      font-style: italic;
+      background-color: #fff3cd;
+      color: #856404;
+      padding: 12px 18px;
+      border-radius: 8px;
+      border: 1px solid #ffeeba;
+      display: inline-block;
+      max-width: 600px;
+      min-height: 40px;
+      user-select: none;
+    }
+
+    /* 页脚样式 */
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: #fff;
+      font-size: 0.9em;
+      margin-top: 50px;
+    }
+
+    /* 响应式调整标题大小 */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2em;
+        padding: 8px 15px;
+      }
+      figure img {
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>探索日本 Japan</h1>
+  </header>
+
+  <div class="container">
+
+    <section id="geography">
+      <h2>地理概况</h2>
+      <p>日本位于东亚，由四大岛屿（本州、北海道、九州、四国）和数千个小岛组成，地形多山，四季分明。富士山是日本最高峰，也是国家象征。</p>
+      <div class="photo-grid">
+        <figure>
+          <img src="https://zh.japanopia-fuji.com/wp-content/uploads/2024/11/FUJI_15spots-e1742982275865.png" alt="富士山">
+          <figcaption>富士山与河口湖的绝美景色</figcaption>
+        </figure>
+        <figure>
+          <img src="https://hk.on.cc/cnt/aeanews/20191117/photo/bkn-20191117030752793-1117_00912_001_01p.jpg?20191117133959" alt="箱根山">
+          <figcaption>箱根的山景与艺术馆</figcaption>
+        </figure>
+        <figure>
+          <img src="https://www.tripjalan.com/wp-content/uploads/2019/09/Hokaido-Winter-Ice-Village.jpg>北海道的自然风光</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="history">
+      <h2>历史背景</h2>
+      <p>日本有着悠久的历史，从古代大和政权、武士幕府，到明治维新、现代化崛起，再到战后经济奇迹，是世界历史的重要组成部分。</p>
+      <div class="photo-grid">
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlNYMUq914v5DFavnDqDLLs0WNhyHcrNIRYg&s" alt="二条城">
+          <figcaption>历史悠久的二条城</figcaption>
+        </figure>
+        <figure>
+          <https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQkaWTWd6sG4lEE8ewYzUIkR6sBUy-7ZgvtQ&s" alt="姬路城">
+          <figcaption>保存完好的姬路城</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwJLzZ2BSvlGKX9I72Ta2S1y4c7Nhe1yKb9Q&s" alt="明治神宫">
+          <figcaption>明治神宫入口</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="culture">
+      <h2>文化特色</h2>
+      <p>日本文化融合了传统与现代，如茶道、花道、和服，以及动漫、J-pop等流行文化。尊重礼仪、追求美感是日本文化的重要组成。</p>
+      <div class="photo-grid">
+        <figure>
+          <img src=https://static.wixstatic.com/media/cd2edc_18502272e5074c5f937332b26a39cd7f~mv2.jpg/v1/fill/w_640,h_400,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/cd2edc_18502272e5074c5f937332b26a39cd7f~mv2.jpgt="茶道">
+          <figcaption>传统茶道体验</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm6G0qAuh70h9ZB_1w6XbJgURlMmKYRJyZYc0qlZik9TvXDi7WBMMDvfDRtoKbVRE4d8w&usqp=CAU>美丽的和服文化</figcaption>
+        </figure>
+        <figure>
+          <img src="https://travel.rakuten.com/contents/sites/contents/files/styles/max_1300x1300/public/2024-01/cherry-blossom-tokyo_5.jpg?itok=2DshBXQX" alt="东京塔和樱花">
+          <figcaption>东京塔与樱花</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="food">
+      <h2>特色美食</h2>
+      <p>日本美食闻名世界，如寿司、拉面、天妇罗、和牛等。注重食材新鲜和摆盘美学，是日本料理的重要特色。</p>
+      <div class="photo-grid">
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg" alt="寿司拼盘">
+          <figcaption>精美的寿司拼盘</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEA9GveXbTu_VjpDgVihxS-GH8Gd4-K1ilfg&s" alt="拉面">
+          <figcaption>浓郁的豚骨拉面</figcaption>
+        </figure>
+        <figure>
+          <img src="https://rimage.gnst.jp/livejapan.com/public/article/detail/a/20/00/a2000643/img/basic/a2000643_main.jpg" alt="天妇罗">
+          <figcaption>酥脆的天妇罗</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="tourism">
+      <h2>热门景点</h2>
+      <p>游客喜爱的景点包括京都古都、东京塔、奈良的鹿、北海道雪景和冲绳海滩等。春天赏樱、秋天赏枫，四季皆有风情。</p>
+      <div class="photo-grid">
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN5r54Xvwb7aVzbrGdGcKYY7IJdCGI1Q7RQsExo1quFvNDiFjgBVc1lrshlD8x9uXM_tQ&usqp=CAU" alt="伏见稻荷大社">
+          <figcaption>京都伏见稻荷大社</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJcT8gPeWMWc6QTr-rq5_yE5YWWQ3BFWgG0Q&s" alt="东京塔">
+          <figcaption>东京塔夜景</figcaption>
+        </figure>
+        <figure>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf9goVGjUwr_L0Epe0Ou_sSbVfR7djAyCUJw&s" alt="奈良的鹿">
+          <figcaption>自由行走的鹿群</figcaption>
+        </figure>
+        <figure>
+          <img src="https://www.snowfes.com/common/img/p-venue/img-odori01.webp" alt="札幌雪祭">
+          <figcaption>北海道札幌雪祭</figcaption>
+        </figure>
+        <figure>
+          <img src="https://image.cdn-eztravel.com.tw/isSv2b3VQ_7W3eOflp_JkjuPNMRz8tlDCmz1hWMNn8M/g:ce/aHR0cHM6Ly92YWNhdGlvbi5jZG4tZXp0cmF2ZWwuY29tLnR3L3BvaS9qcC9PS0EvU3Vuc2V0IEJlYWNoL3NodXR0ZXJzdG9ja18zMzA4MjEyMjIuanBn.jpg" alt="冲绳海滩">
+          <figcaption>冲绳美丽的海滩日落</figcaption>
+        </figure>
+      </div>
+      <button onclick="showFunFact()">点击了解一个有趣的日本冷知识！</button>
+      <p id="funFact"></p>
+    </section>
+
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 日本国家介绍网页 | 由AI生成设计</p>
+  </div>
+
+  <script>
+    function showFunFact() {
+      const facts = [
+        "在日本，便利店数量超过5万家，几乎每条街角都有。",
+        "日本有超过6800个岛屿，但约97%的人口居住在四大岛上。",
+        "东京是世界上人口最多的城市之一，超过3700万人口。",
+        "日本人平均寿命为世界前列，超过84岁。",
+        "日本的新干线列车最快可达时速320公里。"
+      ];
+      const randomFact = facts[Math.floor(Math.random() * facts.length)];
+      const funFactElement = document.getElementById('funFact');
+      funFactElement.innerText = randomFact;
+    }
+  </script>
+</body>
+</html>
